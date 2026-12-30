@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0c0d12" />
+    <meta
+      name="description"
+      content="Investigate a missed withdrawal, learn and verify a payout rule, then review historical corrections in a local, synthetic sandbox."
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'; img-src 'self' data:"
+    />
+    <title>ContractHeal · Payout repair</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/mark.svg" />
+    <link rel="preload" href="./assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./ui/style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header id="header"></header>
+    <main id="main" class="wrap" tabindex="-1">
+      <div class="intro">Opening the payout sandbox…</div>
+    </main>
+    <footer class="wrap" id="footer"></footer>
+    <dialog id="dialog" aria-label="Details"></dialog>
+    <div id="tour"></div>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <noscript>Enable JavaScript to run the local payout checker.</noscript>
+  </body>
+</html>
